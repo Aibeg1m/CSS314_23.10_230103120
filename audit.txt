@@ -1,0 +1,12 @@
+﻿ded5b90 - 2026-10-23 10:55:25 +0500 : feat: task 8 compute geometry
+5501f08 - 2026-10-23 10:48:33 +0500 : feat: task 7 memory bandwidth saturation
+732a269 - 2026-10-23 10:39:59 +0500 : feat: task 6 race condition forensics
+ccae19e - 2026-10-23 10:26:42 +0500 : feat: task 5 overhead crossover
+773678b - 2026-10-23 10:23:44 +0500 : feat: task 4 scheduling under skew
+e12a514 - 2026-10-23 10:20:03 +0500 : feat: task 3 false sharing profile
+7644e7f - 2026-10-23 10:14:38 +0500 : feat: task 2 amdahl scaling
+178398b - 2026-10-23 10:07:44 +0500 : feat: task 1 baseline execution
+2756dcb - 2026-10-23 10:06:46 +0500 : feat: task 1 baseline execution
+9c58e94 - 2026-10-23 09:52:52 +0500 : Add files via upload
+1b94883 - 2026-10-23 09:45:19 +0500 : Update README.md
+b73edaf - 2026-10-23 09:43:12 +0500 : Initial commit
